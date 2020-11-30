@@ -78,5 +78,11 @@ Use this component to carry out linking actions or form submissions.
 <td>standalone=({key='', value=''})</td>
 </tr>
 
+
+<tr>
+<td>Disabled</td>
+<td>disabled</td>
+</tr>
+
 </tbody>
 </table>
