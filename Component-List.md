@@ -22,3 +22,8 @@ e.g
   * Standalone, Note that in this setup checkbox and checkboxgroup.item are interchangeable 
 * Fieldset
 * Textarea   
+* DatePicker (consider the cases):
+  * JS enabled: fancy custom datepicker (choose library, make sure compatible with type="date")
+  * CSS but JS: html5 datepicker with theme style
+  * no CSS, JS: html5 datepicker with default browser style
+  * no html5: just input text
