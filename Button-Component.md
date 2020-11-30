@@ -75,5 +75,23 @@ Use this component to carry out linking actions or form submissions.
 <td>success-outline</td>
 </tr>
 
+<tr>
+<td rowspan="2">Proportion</td>
+<td>full-height (non-themable)</td>
+</tr>
+
+<tr>
+<td>full-width (non-themable)</td>
+</tr>
+
+<tr>
+<td rowspan="2">Events</td>
+<td>onClick</td>
+</tr>
+
+<tr>
+<td>standalone=({key='', value=''})</td>
+</tr>
+
 </tbody>
 </table>
