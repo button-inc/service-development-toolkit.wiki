@@ -14,5 +14,3 @@ warning | Use to alert users to potential destructive actions
 danger | Use to alert users to destructive actions
 success | Use to confirm successful actions
 disabled | Use to prevent use of button
-link | Use to have button act as a link
-href | Use with link prop to specify url to direct to
