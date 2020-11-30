@@ -41,6 +41,11 @@
 </tr>
 
 <tr>
+<td>Events</td>
+<td>onChange</td>
+</tr>
+
+<tr>
 <td>Disabled</td>
 <td>disabled</td>
 </tr>
