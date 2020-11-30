@@ -1,3 +1,4 @@
+Note: Include defaultProps on style object to pass on attributes
 
 <table>
 <body>
