@@ -1,7 +1,6 @@
 * Button
 * Link
 * Input
-* Checkbox
 * TextArea
 * RadioGroup (Has RadioGroup.Item for radios)
 e.g 
