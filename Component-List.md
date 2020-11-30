@@ -31,3 +31,11 @@ e.g
 * FilePicker (consider datepicker cases)
 * Header
 * Footer
+* SelectGroup with items
+e.g 
+```
+<SelectGroup name="" title="">
+  <SelectGroup.Item label="string"/>
+  <SelectGroup.Item label="string2" />
+</SelectGroup>
+```
