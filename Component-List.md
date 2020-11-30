@@ -10,6 +10,15 @@ e.g
   <RadioGroup.Item label="string2" />
 </RadioGroup>
 ```
-* CheckboxGroup, similar to above   
+* CheckboxGroup, similar to above 
+e.g 
+```
+<CheckboxGroup name="" title="">
+  <CheckboxGroup.Item label="string"/>
+  <CheckboxGroup.Item label="string2" />
+</CheckboxGroup>
+```
+* Checkbox 
+  * Standalone, Note that in this setup checkbox and checkboxgroup.item are interchangeable 
 * Fieldset
 * Textarea   
