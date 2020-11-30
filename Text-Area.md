@@ -1,3 +1,6 @@
+Element will pass on provided props, such as name, pattern, etc.
+
+Note: Include defaultProps on style object to pass on rows
 
 <table>
 <body>
