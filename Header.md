@@ -14,15 +14,6 @@ They take prop collapsing to specify which segments hide
 </tr>
 
 <tr>
-<td rowspan="2">Width</td>
-<td>narrow</td>
-</tr>
-
-<tr>
-<td>wide</td>
-</tr>
-
-<tr>
 <td>collapse</td>
 <td>collapse="x px"</td>
 </tr>
