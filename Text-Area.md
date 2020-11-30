@@ -45,10 +45,5 @@
 <td>disabled</td>
 </tr>
 
-<tr>
-<td>Name</td>
-<td>name=''</td>
-</tr>
-
 </tbody>
 </table>
