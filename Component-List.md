@@ -27,3 +27,7 @@ e.g
   * CSS but JS: html5 datepicker with theme style
   * no CSS, JS: html5 datepicker with default browser style
   * no html5: just input text
+* Message (alert, hint)
+* FilePicker (consider datepicker cases)
+* Header
+* Footer
