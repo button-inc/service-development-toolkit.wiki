@@ -35,7 +35,7 @@ Use this component to carry out linking actions or form submissions.
 </tr>
 
 <tr>
-<td rowspan="12">Variants</td>
+<td rowspan="7">Variants</td>
 <td>primary</td>
 </tr>
 
@@ -57,22 +57,7 @@ Use this component to carry out linking actions or form submissions.
 </tr>
 
 <tr>
-<td>primary-outline</td>
-</tr>
-<tr>
-<td>secondary-outline</td>
-</tr>
-<tr>
-<td>info-outline</td>
-</tr>
-<tr>
-<td>warning-outline</td>
-</tr>
-<tr>
-<td>danger-outline</td>
-</tr>
-<tr>
-<td>success-outline</td>
+<td>outline</td>
 </tr>
 
 <tr>
