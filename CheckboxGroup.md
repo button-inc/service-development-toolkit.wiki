@@ -14,12 +14,6 @@
 <td>tiny</td>
 </tr>
 
-
-<tr>
-<td>Events</td>
-<td>onChange</td>
-</tr>
-
 <tr>
 <td>small</td>
 </tr>
@@ -44,6 +38,11 @@
 <tr>
 <td>Name</td>
 <td>name</td>
+</tr>
+
+<tr>
+<td>Events</td>
+<td>onChange</td>
 </tr>
 
 <tr>
