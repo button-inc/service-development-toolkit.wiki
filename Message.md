@@ -1,14 +1,21 @@
+# Message 
+
+A message box to display information to the user.
 
 <table>
-<body>
+<tbody>
 <tr>
   <th>Group</th>
   <th>Prop</th>
+  <th>Type</th>
+  <th>Description</th>
 </tr>
 
 <tr>
 <td rowspan="7">Sizes</td>
 <td>mini</td>
+<td rowspan="7">boolean</td>
+<td rowspan="7">Sizing options intended to modify font-size and padding</td>
 </tr>
 
 <tr>
@@ -32,8 +39,30 @@
 </tr>
 
 <tr>
+<td rowspan="2">Proportion</td>
+<td>full-height (non-themable)</td>
+<td rowspan="2">boolean</td>
+<td>Component takes 100% of parent height</td>
+</tr>
+
+<tr>
+<td>full-width (non-themable)</td>
+<td>Component takes 100% of parent width</td>
+</tr>
+
+<tr>
+<td>Closable</td>
+<td>closable</td>
+<td>boolean</td>
+<td>Includes a clickable icon to close message</td>
+</tr>
+
+
+<tr>
 <td rowspan="7">Variants</td>
 <td>primary</td>
+<td rowspan="7">boolean</td>
+<td rowspan="7">Styling options</td>
 </tr>
 
 <tr>
@@ -57,19 +86,16 @@
 <td>hint</td>
 </tr>
 
-<tr>
-<td rowspan="2">Proportion</td>
-<td>full-height (non-themable)</td>
-</tr>
-
-<tr>
-<td>full-width (non-themable)</td>
-</tr>
-
-<tr>
-<td rowspan="2">Closable</td>
-<td>closable</td>
-</tr>
-
 </tbody>
 </table>
+
+## Expected behaviours in progressive enhancements
+
+### HTML
+- it displays the contents of the message
+
+### HTML + CSS
+- it applies the theme styles and allows for closing the element.
+
+### HTML + CSS + JS
+- It is removed from page when closed.
