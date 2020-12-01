@@ -1,13 +1,19 @@
+# Checkbox
+
+Checkbox can be used as standalone or a child of a checkbox group (interchangeable with Checkbox.item)
+
 <table>
 <body>
 <tr>
   <th>Group</th>
   <th>Prop</th>
+  <th>Description</th>
 </tr>
 
 <tr>
 <td rowspan="7">Sizes</td>
 <td>mini</td>
+<td rowspan="7">Sizing options intended to modify font-size and padding</td>
 </tr>
 
 <tr>
@@ -33,14 +39,17 @@
 <tr>
 <td>Label</td>
 <td>label</td>
+<td>label for the checkbox</td>
 </tr>
 
 <tr>
 <td>Name</td>
 <td>name</td>
+<td>name for the checkbox</td>
 </tr>
 
 <tr>
 <td>Disabled</td>
 <td>disabled</td>
+<td>disable checkbox</td>
 </tr>
