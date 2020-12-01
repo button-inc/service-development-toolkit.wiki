@@ -6,12 +6,12 @@
 </tr>
 
 <tr>
-<td>Action</td>
+<td>action</td>
 <td>action</td>
 </tr>
 
 <tr>
-<td>Method</td>
+<td>method</td>
 <td>method</td>
 </tr>
 
