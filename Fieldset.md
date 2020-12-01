@@ -12,11 +12,6 @@
 </tr>
 
 <tr>
-  <td>Form</td>
-  <td>form</td>
-</tr>
-
-<tr>
 <td rowspan="7">Sizes</td>
 <td>mini</td>
 </tr>
