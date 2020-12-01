@@ -1,17 +1,20 @@
-Element will pass on provided props, such as name, pattern, etc.
-
-Note: Include defaultProps on style object to pass on rows
+# Text Area
 
 <table>
 <body>
 <tr>
   <th>Group</th>
   <th>Prop</th>
+  <th>Type</th>
+  <th>Description</th>
 </tr>
+
 
 <tr>
 <td rowspan="7">Sizes</td>
 <td>mini</td>
+<td rowspan="7">boolean</td>
+<td rowspan="7">Sizing options intended to modify font-size and padding</td>
 </tr>
 
 <tr>
@@ -37,16 +40,33 @@ Note: Include defaultProps on style object to pass on rows
 <tr>
 <td rowspan="2">Proportion</td>
 <td>full-height (non-themable)</td>
+<td>boolean</td>
+<td>Component takes 100% of parent height</td>
 </tr>
 
 <tr>
 <td>full-width (non-themable)</td>
+<td>boolean</td>
+<td>Component takes 100% of parent width</td>
 </tr>
 
 <tr>
 <td>Disabled</td>
 <td>disabled</td>
+<td>boolean</td>
+<td>Set to true to disable input</td>
 </tr>
 
 </tbody>
 </table>
+
+## Expected behaviours in progressive enhancements
+
+### HTML
+- it displays the input and submits the form data when the parent form is submitted.
+
+### HTML + CSS
+- it applies the theme styles; no additional functional enhancement.
+
+### HTML + CSS + JS
+- it support custom event handlers.
