@@ -106,3 +106,4 @@
 
 ### HTML + CSS + JS
 - it support `onClick` event to add extra logic before submitting the form or communicate backend API.
+- In case of submitting form data via API on `onClick` event the form component is responsible for cancelling the default behaviour.
