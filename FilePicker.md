@@ -59,3 +59,14 @@ Input to select a file. We may want to use a pre-made component when js enabled,
 
 </tbody>
 </table>
+
+## Expected behaviours in progressive enhancements
+
+### HTML
+- it selects a file using HTML file input type
+
+### HTML + CSS
+- it applies the theme styles; no additional functional enhancement.
+
+### HTML + CSS + JS
+- TBD, can decide to use an external component for additional interactivity.
