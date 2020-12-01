@@ -44,4 +44,4 @@ e.g
 ```
 
 ## Notes:
--  Components will pass forward received props, e.g the input element will pass forward received props to an input tag for attributes such as maxlength
+-  Components will pass forward received props, e.g the input element will pass forward received props to an input tag for attributes such as maxlength. Current documentation focuses on custom props and needs to be expanded to reflect this
