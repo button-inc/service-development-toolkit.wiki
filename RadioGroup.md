@@ -78,6 +78,9 @@ A grouping component for radio buttons.
 </tbody>
 </table>
 
+## Accessibility
+- Grouped inputs should use a [fieldset](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset) with the title appearing in the legend
+
 ## Expected behaviours in progressive enhancements
 
 ### HTML
