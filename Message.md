@@ -89,7 +89,10 @@ A message box to display information to the user.
 </tbody>
 </table>
 
-## Expected behaviours in progressive enhancements
+## Accessibility
+- Consider [alert role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/ARIA_Techniques/Using_the_alert_role) when implementing, and whether we should apply it to this component or maybe split the component into a custom alert and message.
+
+## Expected behaviors in progressive enhancements
 
 ### HTML
 - it displays the contents of the message
