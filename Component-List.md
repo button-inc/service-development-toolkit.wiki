@@ -42,3 +42,6 @@ e.g
   <SelectGroup.Item label="string2" />
 </SelectGroup>
 ```
+
+## Notes:
+-  Components will pass forward received props, e.g the input element will pass forward received props to an input tag for attributes such as maxlength
