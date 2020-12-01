@@ -44,6 +44,9 @@ Header (navbar) element to display at top of page. Will have related components 
 </tbody>
 </table>
 
+## Accessibility
+- Consider use of [nav](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav) component. Should we allow users to pass some sort of nav prop to a section if it will contain links? Wrapping in a nav generally could cause poor accessibility if the user does not put any links in the header
+
 ## Expected behaviours in progressive enhancements
 
 ### HTML
