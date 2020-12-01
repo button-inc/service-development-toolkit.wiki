@@ -51,7 +51,8 @@ A child radio button for a RadioGroup component.
 <td>string</td>
 <td>set true to disable the radio button</td>
 </tr>
-
+</tbody>
+</table>
 
 ## Expected behaviours in progressive enhancements
 
