@@ -93,6 +93,13 @@ Input element. Element passes on HTML attribute props, such as maxlength.
 </tr>
 
 <tr>
+<td>Name</td>
+<td>name</td>
+<td>string</td>
+<td>Name for input element</td>
+</tr>
+
+<tr>
 <td>Events</td>
 <td>onChange</td>
 <td>function</td>
