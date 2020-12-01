@@ -12,9 +12,9 @@ Header (navbar) element to display at top of page. Will have related components 
   <Header.Center>
     ...
   </Header.Center>
-  <Header.Right>
+  <Header.Right collapsing>
     ...
-  </Header.Right collapsing>
+  </Header.Right>
 </Header>
 ```
 
