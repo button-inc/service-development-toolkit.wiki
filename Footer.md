@@ -21,6 +21,9 @@ Page footer element.
 </tbody>
 </table>
 
+## Accessibility
+- Use a semantic [footer](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer) element. Consider the [accessibility concerns](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer#Accessibility_concerns) and whether to support legacy safari.
+
 ## Expected behaviours in progressive enhancements
 
 ### HTML
