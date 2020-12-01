@@ -41,16 +41,6 @@
 </tr>
 
 <tr>
-<td>Events</td>
-<td>onChange</td>
-</tr>
-
-<tr>
-<td>defaultValues</td>
-<td>defaultValues = []</td>
-</tr>
-
-<tr>
 <td>Disabled</td>
 <td>disabled</td>
 </tr>
