@@ -4,7 +4,7 @@
 * TextArea
 * RadioGroup (Has RadioGroup.Item for radios)
 e.g 
-```
+``` javascript
 <RadioGroup name="" title="">
   <RadioGroup.Item label="string"/>
   <RadioGroup.Item label="string2" />
@@ -12,7 +12,7 @@ e.g
 ```
 * CheckboxGroup, similar to above 
 e.g 
-```
+``` javascript
 <CheckboxGroup name="" title="">
   <CheckboxGroup.Item label="string"/>
   <CheckboxGroup.Item label="string2" />
@@ -36,7 +36,7 @@ e.g
 * Col
 * SelectGroup with items
 e.g 
-```
+``` javascript
 <SelectGroup name="" title="">
   <SelectGroup.Item label="string"/>
   <SelectGroup.Item label="string2" />
