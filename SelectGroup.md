@@ -62,13 +62,6 @@ A grouping component for select options.
 </tr>
 
 <tr>
-<td>Events</td>
-<td>onChange</td>
-<td>function</td>
-<td>handler for the onChange event</td>
-</tr>
-
-<tr>
 <td>Disabled</td>
 <td>disabled</td>
 <td>boolean</td>
