@@ -72,8 +72,7 @@ A grouping component for multiple related checkboxes
 </table>
 
 ## Accessibility
-- Grouped inputs should use a [fieldset](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset) with the title appearing in the legend
-
+CheckboxGroup is intended to be a wrapper element that will use a [fieldset](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset) around the related checkbox elements. This will make it easier for users to group and label related inputs naturally, but will be the same result as using a fieldset along with checkboxes.
 
 ## Expected behaviours in progressive enhancements
 
