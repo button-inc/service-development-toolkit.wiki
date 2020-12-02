@@ -46,6 +46,13 @@ Checkbox can be used as standalone or a child of a checkbox group (interchangeab
 </tr>
 
 <tr>
+<td>Value</td>
+<td>value</td>
+<td>string</td>
+<td>value for the checkbox</td>
+</tr>
+
+<tr>
 <td>Name</td>
 <td>name</td>
 <td>string</td>
