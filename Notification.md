@@ -1,6 +1,6 @@
-# Message 
+# Notification
 
-A message box to display information to the user.
+A notification to display information to the user.
 
 <table>
 <tbody>
