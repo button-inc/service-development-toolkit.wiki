@@ -62,13 +62,6 @@ A grouping component for radio buttons.
 </tr>
 
 <tr>
-<td>Events</td>
-<td>onChange</td>
-<td>function</td>
-<td>handler for the onChange event</td>
-</tr>
-
-<tr>
 <td>Disabled</td>
 <td>disabled</td>
 <td>boolean</td>
@@ -79,7 +72,7 @@ A grouping component for radio buttons.
 </table>
 
 ## Accessibility
-- Grouped inputs should use a [fieldset](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset) with the title appearing in the legend
+RadioGroup is intended to be a wrapper element that will use a [fieldset](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/fieldset) around the related radio buttons. This will make it easier for users to group and label related inputs naturally, but will be the same result as using a fieldset along with radio buttons.
 
 ## Expected behaviours in progressive enhancements
 
