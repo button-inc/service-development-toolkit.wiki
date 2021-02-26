@@ -1,0 +1,4 @@
+- Creating forms from a single schema (built on top of react json schema form, similar syntax).
+- Support forms for non-js users.
+- Support single-question per page for a better user experience.
+- Easily plug-in with component-library.
