@@ -1,5 +1,5 @@
-# Welcome to the pangolin wiki!
+# Welcome to the Toolkit wiki!
 
 ## Useful Links
 
-- [Storybook](https://thebuttonclan.github.io/pangolin)
+- [Storybook](https://button-inc.github.io/service-development-toolkit/@button-inc/bcgov-theme/index.html)
